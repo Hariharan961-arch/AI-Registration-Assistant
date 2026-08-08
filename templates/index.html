@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Registration Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="chat-header">
+
+            <div class="bot-profile">
+
+                <div class="bot-avatar">
+                    🤖
+                </div>
+
+                <div class="bot-info">
+
+                    <h1>
+                        AI Registration Assistant
+                    </h1>
+
+                    <span>
+                        ● Online
+                    </span>
+
+                </div>
+
+            </div>
+
+            <button
+                class="reset-button"
+                onclick="resetChat()"
+                title="Start a new registration">
+
+                ↻ New
+
+            </button>
+
+        </header>
+
+
+        <!-- ================= PROGRESS ================= -->
+
+        <div class="progress-section">
+
+            <div class="progress-info">
+
+                <span id="progressText">
+                    Ready to register
+                </span>
+
+                <span id="progressPercentage">
+                    0%
+                </span>
+
+            </div>
+
+            <div class="progress-container">
+
+                <div
+                    id="progressBar"
+                    class="progress-bar">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= CHAT ================= -->
+
+        <main
+            class="chat-box"
+            id="chatBox">
+
+            <!-- Welcome message -->
+
+            <div class="message bot-message">
+
+                <div class="message-avatar">
+                    🤖
+                </div>
+
+                <div class="message-content">
+
+                    <div class="message-name">
+                        AI Assistant
+                    </div>
+
+                    <div class="message-text">
+
+                        👋 Hello! Welcome to the
+                        <b>AI & Data Science Internship
+                        Registration Assistant.</b>
+
+                        <br><br>
+
+                        I can help you complete your
+                        internship registration.
+
+                        <br><br>
+
+                        Click <b>Start Registration</b>
+                        below or type
+                        <b>register</b> to begin.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+
+        <!-- ================= QUICK ACTIONS ================= -->
+
+        <div class="quick-actions">
+
+            <button
+                onclick="sendQuickMessage('register')">
+
+                🚀 Register
+
+            </button>
+
+            <button
+                onclick="sendQuickMessage('help')">
+
+                ❓ Help
+
+            </button>
+
+            <button
+                onclick="sendQuickMessage('duration')">
+
+                📅 Duration
+
+            </button>
+
+            <button
+                onclick="sendQuickMessage('certificate')">
+
+                🏆 Certificate
+
+            </button>
+
+        </div>
+
+
+        <!-- ================= INPUT ================= -->
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Type your message..."
+                autocomplete="off">
+
+            <button
+                id="sendButton"
+                onclick="sendMessage()">
+
+                <span>
+                    Send
+                </span>
+
+                ➤
+
+            </button>
+
+        </div>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer>
+
+            <span>
+                🔒 Your registration details are
+                stored securely.
+            </span>
+
+        </footer>
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script
+        src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+
+</html>

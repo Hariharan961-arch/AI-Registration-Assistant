@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Hariharan Sivakumar",
+        "email": "sharishariharan@gmail.com",
+        "phone": "9876543210",
+        "college": "J.N.N institute of engineering",
+        "degree": "B.Tech",
+        "department": "AI & DS",
+        "year": "2",
+        "experience": "Begineer"
+    },
+    {
+        "name": "hari",
+        "email": "harier@gmail.com",
+        "phone": "7596548223",
+        "college": "kk college of engineering",
+        "degree": "b.tech",
+        "department": "ai and ds",
+        "year": "2",
+        "experience": "begineer"
+    },
+    {
+        "college": "J.N.N Institute of engineering",
+        "degree": "B.Tech",
+        "department": "AI & DS",
+        "email": "hari112@gmail.com",
+        "name": "register",
+        "phone": "7875710462",
+        "year": "2",
+        "experience": "Intermediate"
+    },
+    {
+        "college": "ABC college of engineering",
+        "degree": "B.Tech",
+        "department": "AI & DS",
+        "email": "John76@gmail.com",
+        "name": "john",
+        "phone": "9845356712",
+        "year": "2",
+        "experience": "Intermediate"
+    }
+]

@@ -1,0 +1,150 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "hi",
+                "hello",
+                "hey",
+                "good morning",
+                "good afternoon",
+                "good evening",
+                "hai",
+                "hii"
+            ],
+            "responses": [
+                "👋 Hello! Welcome to the AI & Data Science Internship Registration Assistant.",
+                "Hi! 😊 I'm here to help you with your internship registration."
+            ]
+        },
+
+        {
+            "tag": "register",
+            "patterns": [
+                "register",
+                "registration",
+                "apply",
+                "application",
+                "sign up",
+                "signup",
+                "join",
+                "i want to register",
+                "i want to apply",
+                "register me"
+            ],
+            "responses": [
+                "🚀 Great! Let's begin your internship registration."
+            ]
+        },
+
+        {
+            "tag": "help",
+            "patterns": [
+                "help",
+                "support",
+                "guide",
+                "assist",
+                "what can you do",
+                "how can you help me",
+                "i need help"
+            ],
+            "responses": [
+                "🤖 I can help you with internship registration, eligibility, duration, certificates and application information."
+            ]
+        },
+
+        {
+            "tag": "duration",
+            "patterns": [
+                "duration",
+                "how long",
+                "internship duration",
+                "how many months",
+                "how many weeks",
+                "internship period"
+            ],
+            "responses": [
+                "📅 The internship duration is 1 month."
+            ]
+        },
+
+        {
+            "tag": "certificate",
+            "patterns": [
+                "certificate",
+                "do i get certificate",
+                "will i get certificate",
+                "completion certificate",
+                "certificate after internship",
+                "internship certificate"
+            ],
+            "responses": [
+                "🏆 A certificate can be provided after successful completion of the internship."
+            ]
+        },
+
+        {
+            "tag": "mode",
+            "patterns": [
+                "online",
+                "offline",
+                "mode",
+                "is it online",
+                "is this online",
+                "online internship",
+                "work from home"
+            ],
+            "responses": [
+                "🌐 This is an online internship."
+            ]
+        },
+
+        {
+            "tag": "eligibility",
+            "patterns": [
+                "eligibility",
+                "eligible",
+                "who can apply",
+                "am i eligible",
+                "eligibility criteria",
+                "eligibility requirements",
+                "who is eligible"
+            ],
+            "responses": [
+                "🎓 Students from B.Tech, B.E, BCA, B.Sc, MCA, M.Tech and related fields can apply."
+            ]
+        },
+
+        {
+            "tag": "thanks",
+            "patterns": [
+                "thanks",
+                "thank you",
+                "thank",
+                "thanks a lot",
+                "thankyou",
+                "appreciate it"
+            ],
+            "responses": [
+                "😊 You're welcome! I'm happy to help.",
+                "You're welcome! Good luck with your internship! 🚀"
+            ]
+        },
+
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "bye",
+                "goodbye",
+                "see you",
+                "exit",
+                "quit",
+                "see you later"
+            ],
+            "responses": [
+                "👋 Goodbye! Have a great day!",
+                "See you! All the best for your internship! 🚀"
+            ]
+        }
+    ]
+}
